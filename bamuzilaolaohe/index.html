@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>木子姥姥和溜溜照片_祖孙日常影像_家庭生活记录</title>
+<meta name="description" content="木子姥姥和溜溜照片品牌官网，记录祖孙同框的温暖瞬间，提供家庭日常影像定制、老照片修复与生活记录类服务预约。">
+<meta name="keywords" content="木子姥姥和溜溜照片,祖孙日常,家庭影像,生活记录,老照片修复">
+<meta name="theme-color" content="#5b7c99">
+<meta property="og:title" content="木子姥姥和溜溜照片_祖孙日常影像_家庭生活记录">
+<meta property="og:description" content="记录木子姥姥和溜溜的每一个日常瞬间，家庭影像定制与生活记录服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "木子姥姥和溜溜照片",
+  "alternateName": "木子姥姥影像馆",
+  "description": "专注祖孙日常影像与家庭生活记录的影像工作室，主营家庭合影、日常抓拍与老照片修复。",
+  "url": "https://www.muzilaolao.example/",
+  "foundingDate": "2018-05-20",
+  "areaServed": "全国",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+86-400-820-1887",
+    "email": "hello@muzilaolao.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#5b7c99;
+  --primary-dark:#3d5a72;
+  --primary-light:#8fb3cb;
+  --accent:#e79a6b;
+  --accent-soft:#f6d9c4;
+  --ink:#243441;
+  --ink-soft:#55697a;
+  --line:#dbe4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(61,90,114,.10);
+  --shadow-hover:0 14px 38px rgba(61,90,114,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.3rem);
+  font-weight:800;letter-spacing:.02em;color:var(--primary-dark);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:#eaf1f6;color:var(--primary-dark);}
+.nav-links a.active{background:var(--primary);color:#fff;}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:700;
+  padding:.6rem 1.15rem;border-radius:999px;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(91,124,153,.32);}
+.btn-primary:hover,.btn-primary:focus{background:var(--primary-dark);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;color:var(--primary-dark);border:1.5px solid var(--line);}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--primary);background:#eef4f9;}
+.btn-accent{background:var(--accent);color:#3a2415;}
+.btn-accent:hover,.btn-accent:focus{background:#dd8552;}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);
+  background:#fff;cursor:pointer;flex-direction:column;gap:5px;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--primary-dark);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#e9f1f7 0%,#f7f2ec 55%,#eef4f8 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:38vw;height:38vw;
+  background:radial-gradient(circle at 30% 30%,rgba(231,154,107,.28),transparent 68%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.75rem);line-height:1.35;margin:.4rem 0 .9rem;
+  letter-spacing:.01em;color:var(--ink);
+}
+.hero h1 em{font-style:normal;color:var(--primary-dark);}
+.hero p{color:var(--ink-soft);font-size:clamp(.98rem,1.1vw,1.08rem);margin:0 0 1.4rem;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:700;
+  letter-spacing:.12em;color:var(--primary-dark);background:#fff;border:1px solid var(--line);
+  padding:.3rem .85rem;border-radius:999px;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;}
+.hero-stats div strong{display:block;font-size:clamp(1.25rem,2vw,1.6rem);color:var(--primary-dark);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff;
+  transform:rotate(-1.2deg);transition:transform .35s;
+}
+.hero-figure:hover{transform:rotate(0) translateY(-4px);box-shadow:var(--shadow-hover);}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.7rem 1rem;background:#fff;}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.95rem);margin:.3rem 0 .7rem;letter-spacing:.01em;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.tag-line{font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--accent);}
+
+/* 关于 / 故事 */
+.story{background:#fff;}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.8rem);align-items:center;}
+.story-text h2{margin-top:0;}
+.story-text p{color:var(--ink-soft);}
+.story-bullets{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem;}
+.story-bullets li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink);
+  background:var(--bg);border-radius:12px;padding:.65rem .9rem;border-left:4px solid var(--primary-light);
+}
+.story-bullets li b{color:var(--primary-dark);}
+.quote-card{
+  background:linear-gradient(150deg,var(--primary),var(--primary-dark));color:#fff;
+  border-radius:22px;padding:clamp(1.4rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+.quote-card blockquote{margin:0;font-size:clamp(1rem,1.4vw,1.18rem);line-height:1.9;}
+.quote-card cite{display:block;margin-top:1rem;font-style:normal;font-size:.88rem;opacity:.85;}
+
+/* 影像卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--primary-light);}
+.card-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e4ecf2;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(255,255,255,.92);color:var(--primary-dark);
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card-meta{font-size:.78rem;color:var(--primary);font-weight:700;letter-spacing:.04em;}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;padding-top:.5rem;border-top:1px dashed var(--line);
+}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .75rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.6rem .95rem;border-radius:999px;border:1.5px solid var(--line);
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px rgba(91,124,153,.15);}
+.filter-hint{font-size:.85rem;color:var(--ink-soft);width:100%;margin:0;}
+
+/* 服务 */
+.services{background:#fff;}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.service{
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;background:var(--bg);
+  transition:background .25s,border-color .25s,transform .25s;
+}
+.service:hover{background:#fff;border-color:var(--primary-light);transform:translateY(-5px);box-shadow:var(--shadow);}
+.service .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:var(--accent-soft);color:#8a4a22;font-weight:800;font-size:.95rem;margin-bottom:.7rem;
+}
+.service h3{margin:0 0 .4rem;font-size:1.06rem;}
+.service p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:step;}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;right:1rem;top:.8rem;font-size:2rem;font-weight:900;color:#eaf1f6;
+}
+.step h3{margin:.2rem 0 .45rem;font-size:1.02rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* 资讯 */
+.news{background:#fff;}
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:200px 1fr;gap:1.2rem;background:var(--bg);
+  border-radius:var(--radius);padding:1rem;border:1px solid var(--line);align-items:center;
+  transition:box-shadow .25s,border-color .25s,background .25s;
+}
+.news-item:hover{background:#fff;border-color:var(--primary-light);box-shadow:var(--shadow);}
+.news-item figure{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:16/10;}
+.news-item figure img{width:100%;height:100%;object-fit:cover;}
+.news-item h3{margin:0 0 .35rem;font-size:1.08rem;}
+.news-item p{margin:0 0 .5rem;font-size:.92rem;color:var(--ink-soft);}
+.news-date{font-size:.78rem;color:var(--primary);font-weight:700;letter-spacing:.05em;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f7fb;}
+.faq-q .icon{flex:0 0 auto;color:var(--primary);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.open .faq-a{max-height:520px;}
+.faq-a p{margin:0;padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* 联系 */
+.contact{background:linear-gradient(140deg,#e9f1f7,#f7f2ec);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start;}
+.contact-card{background:#fff;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);border:1px solid var(--line);}
+.contact-card h3{margin-top:0;}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;}
+.contact-list li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-soft);}
+.contact-list strong{color:var(--ink);}
+.field{margin-bottom:.9rem;display:flex;flex-direction:column;gap:.35rem;font-size:.9rem;color:var(--ink-soft);}
+.field input,.field textarea,.field select{
+  font-family:inherit;font-size:.95rem;padding:.65rem .85rem;border-radius:12px;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink);
+}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:none;border-color:var(--primary);box-shadow:0 0 0 4px rgba(91,124,153,.14);
+}
+.form-note{font-size:.82rem;color:var(--ink-soft);margin:.4rem 0 0;}
+
+/* 页脚 */
+footer{background:#2b3b47;color:#c8d6e1;padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-grid a{color:#c8d6e1;}
+.footer-grid a:hover{color:var(--accent-soft);}
+.footer-brand p{font-size:.9rem;line-height:1.8;margin:.6rem 0 0;color:#a9bccb;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#93a9b9;
+}
+
+/* 悬浮交互 */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:90;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(61,90,114,.35);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:.28s;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.back-top:hover{background:var(--primary-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#20303c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(32,48,60,.55);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;padding:1.6rem;max-width:480px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal p{color:var(--ink-soft);font-size:.94rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap;}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .story-grid,.contact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .nav-links{display:none;}
+  .nav-toggle{display:flex;}
+  .nav-links.open{
+    display:flex;flex-direction:column;align-items:stretch;gap:.2rem;
+    position:absolute;left:4vw;right:4vw;top:calc(100% + .4rem);
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:.6rem;
+    box-shadow:var(--shadow);z-index:120;
+  }
+  .nav-links.open a{padding:.7rem .9rem;}
+}
+@media (max-width:768px){
+  .news-item{grid-template-columns:1fr;}
+  .news-item figure{aspect-ratio:16/9;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .nav-actions .btn-primary{display:none;}
+  .filter-bar input[type="search"]{flex:1 1 100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="logo-mark">木</span>木子姥姥和溜溜照片</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story" class="active">品牌故事</a></li>
+        <li><a href="#gallery">影像作品</a></li>
+        <li><a href="#services">服务项目</a></li>
+        <li><a href="#flow">服务流程</a></li>
+        <li><a href="#news">影像资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-primary">立即预约</a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">祖孙日常影像 · 生活记录</span>
+        <h1 id="heroTitle">把<em>木子姥姥和溜溜照片</em>里那些平凡的日常，留在最耐看的一格里</h1>
+        <p>木子姥姥和溜溜照片，是一间专注祖孙日常与家庭生活记录的影像工作室。我们不摆姿势、不喊口令，只跟着一天的节奏走：清晨的第一碗粥、午后的阳台、傍晚散步的路口。真实的木子姥姥和溜溜照片，比任何精修都更经得起时间。</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">预约拍摄档期</a>
+          <a href="#gallery" class="btn btn-ghost">查看影像作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>900+</strong><span>组家庭生活记录</span></div>
+          <div><strong>12,000+</strong><span>张祖孙日常影像</span></div>
+          <div><strong>4.9 分</strong><span>客户满意度评价</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1000&q=70" alt="木子姥姥和溜溜照片中的祖孙同框日常记录场景" width="1000" height="750" loading="eager">
+        <figcaption>木子姥姥和溜溜照片 · 阳台午后生活记录（示意画面）</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 故事 -->
+  <section id="story" class="story">
+    <div class="container story-grid">
+      <div class="story-text">
+        <span class="tag-line">ABOUT US</span>
+        <h2>木子姥姥和溜溜照片，从一组被反复翻看的旧照片开始</h2>
+        <p>2018 年春天，木子姥姥整理旧相册时发现，家里最珍贵的其实是那些没有主角意识、没有打光的随手拍：端着面碗的溜溜、在楼道口等电梯的木子姥姥、雨天窗边的两个背影。于是，木子姥姥和溜溜照片这个名字被写在了第一本工作手册上。</p>
+        <p>我们相信，好的家庭生活记录不是"拍得好看"，而是"拍得像他们本人"。所以团队在每一次木子姥姥和溜溜照片拍摄前，都会花时间了解家庭成员的真实作息、孩子的兴趣点位和长辈最放松的时刻，再据此设计当天的拍摄动线，全程不打扰、不引导、不催场。</p>
+        <ul class="story-bullets">
+          <li><b>不摆拍：</b>以生活流抓拍为主，让孩子和长辈按照自己的节奏活动。</li>
+          <li><b>轻设备：</b>小机身 + 定焦镜头，尽量不干扰家庭原有氛围。</li>
+          <li><b>可交付：</b>48 小时内初选，7 日内交付自然调色成片与家庭影像微剪辑。</li>
+        </ul>
+      </div>
+      <div class="quote-card">
+        <blockquote>“十几年前的照片，我妈现在还能指着说清那天发生了什么。我们做的，就是让木子姥姥和溜溜照片也有这样的分量——多年以后翻出来，日期不一定记得，情绪一定还在。”</blockquote>
+        <cite>—— 木子姥姥和溜溜照片 影像主理人 · 阿岑</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">GALLERY</span>
+        <h2>木子姥姥和溜溜照片 · 影像作品</h2>
+        <p>按场景筛选，找到最接近你家里生活节奏的记录方式。每一组木子姥姥和溜溜照片都标注了可用标签，支持关键词搜索与标签筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索场景、标签或关键词，例如：厨房 / 阳台" aria-label="搜索影像作品">
+        <button class="chip active" data-filter="全部">全部</button>
+        <button class="chip" data-filter="居家">居家</button>
+        <button class="chip" data-filter="户外">户外</button>
+        <button class="chip" data-filter="节日">节日</button>
+        <button class="chip" data-filter="成长">成长</button>
+        <button class="chip" data-filter="修复">老照片修复</button>
+        <p class="filter-hint" id="filterHint" aria-live="polite">当前展示全部作品，共 6 组。</p>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tags="居家 厨房 日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=800&q=70" alt="木子姥姥和溜溜照片之居家厨房祖孙一起做饭的记录画面" loading="lazy" width="800" height="600">
+            <span class="card-badge">居家 · 厨房</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">晨间 90 分钟</span>
+            <h3>一碗粥的时间</h3>
+            <p>溜溜踮脚够调料罐，木子姥姥在旁边把火调小。木子姥姥和溜溜照片最喜欢的一组，是孩子等出锅时的小动作。</p>
+            <div class="card-foot">
+              <button class="like-btn chip" data-likes="128" aria-label="点赞该作品">♡ 128</button>
+              <button class="chip save-btn" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="居家 阳台 午后">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?auto=format&fit=crop&w=800&q=70" alt="木子姥姥和溜溜照片之阳台午后祖孙晒太阳的生活影像" loading="lazy" width="800" height="600">
+            <span class="card-badge">居家 · 阳台</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">午后 60 分钟</span>
+            <h3>晒被子的下午</h3>
+            <p>自然光穿过晾衣杆，影子正好落在溜溜的脚边。这类木子姥姥和溜溜照片不追求构图工整，更接近生活本身的松散。</p>
+            <div class="card-foot">
+              <button class="like-btn chip" data-likes="96" aria-label="点赞该作品">♡ 96</button>
+              <button class="chip save-btn" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="户外 散步 成长">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="木子姥姥和溜溜照片之户外公园祖孙散步的成长记录" loading="lazy" width="800" height="600">
+            <span class="card-badge">户外 · 散步</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">傍晚 45 分钟</span>
+            <h3>路口等绿灯</h3>
+            <p>一老一小站在斑马线前，牵手的动作持续了整场。木子姥姥和溜溜照片里，最打动人的往往是这种重复出现的小瞬间。</p>
+            <div class="card-foot">
+              <button class="like-btn chip" data-likes="214" aria-label="点赞该作品">♡ 214</button>
+              <button class="chip save-btn" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="节日 生日 居家">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=800&q=70" alt="木子姥姥和溜溜照片之家庭节日生日聚会的记录场景" loading="lazy" width="800" height="600">
+            <span class="card-badge">节日 · 生日</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">全天跟拍</span>
+            <h3>蜡烛点亮的十秒</h3>
+            <p>生日当天最热闹，也最容易拍乱。木子姥姥和溜溜照片选择守在桌角，只记录吹蜡烛前后那十秒的真实反应。</p>
+            <div class="card-foot">
+              <button class="like-btn chip" data-likes="173" aria-label="点赞该作品">♡ 173</button>
+              <button class="chip save-btn" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长 入学 户外">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="木子姥姥和溜溜照片之孩子成长入学阶段的家庭影像" loading="lazy" width="800" height="600">
+            <span class="card-badge">成长 · 入学</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">节点跟拍</span>
+            <h3>书包比人还大</h3>
+            <p>开学第一天的早晨，书包带总是从肩膀滑下来。木子姥姥和溜溜照片把成长节点拆成若干可拍的细节，而不是只拍一张校门口合影。</p>
+            <div class="card-foot">
+              <button class="like-btn chip" data-likes="142" aria-label="点赞该作品">♡ 142</button>
+              <button class="chip save-btn" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="修复 老照片 居家">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=800&q=70" alt="木子姥姥和溜溜照片之老照片数字化与修复服务展示" loading="lazy" width="800" height="600">
+            <span class="card-badge">修复 · 老照片</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">修复 3–5 日</span>
+            <h3>把泛黄的边缘补回来</h3>
+            <p>折痕、褪色、霉斑，木子姥姥和溜溜照片对老照片先做无损扫描，再按原色调复原，不做过度磨皮，保留纸张的质感。</p>
+            <div class="card-foot">
+              <button class="like-btn chip" data-likes="187" aria-label="点赞该作品">♡ 187</button>
+              <button class="chip save-btn" aria-label="收藏该作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">SERVICE</span>
+        <h2>木子姥姥和溜溜照片提供的四类生活记录服务</h2>
+        <p>按家庭真实需求拆分，从一次半日跟拍到长期成长档案，都可以单独预约或组合使用。</p>
+      </div>
+      <div class="service-grid">
+        <article class="service">
+          <span class="num">01</span>
+          <h3>半日生活跟拍</h3>
+          <p>约 3 小时，覆盖一个完整的生活片段：早饭、家务、下楼遛弯。适合想留下"普通一天"的家庭，木子姥姥和溜溜照片默认提供 60 张精修。</p>
+        </article>
+        <article class="service">
+          <span class="num">02</span>
+          <h3>祖孙家庭合影</h3>
+          <p>以家里的沙发、餐桌或小区花园为背景，拍摄 2 至 3 代同框的合影与互动瞬间，不设棚拍灯光，保留家庭原貌。</p>
+        </article>
+        <article class="service">
+          <span class="num">03</span>
+          <h3>老照片修复与数字化</h3>
+          <p>纸质老照片无损扫描、去折痕、补色与轻度还原，交付高清电子文件与可选冲印版，让木子姥姥和溜溜照片的旧时光继续延展。</p>
+        </article>
+        <article class="service">
+          <span class="num">04</span>
+          <h3>年度成长档案</h3>
+          <p>一年内分 4 次上门记录，按季节或节点拍摄，年末整合成一本家庭生活记录册与一段 3 分钟微剪辑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">PROCESS</span>
+        <h2>从沟通到交付，木子姥姥和溜溜照片只需四步</h2>
+        <p>流程尽量轻简，避免让家庭为拍摄做额外准备。所有环节都支持线上完成。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求沟通</h3>
+          <p>线上或电话沟通 20 分钟，确认拍摄场景、家庭成员作息和禁忌事项，形成当天的记录动线。</p>
+        </article>
+        <article class="step">
+          <h3>上门记录</h3>
+          <p>摄影师提前 15 分钟到场熟悉环境，全程自然光与轻声交流，不打断生活原有节奏。</p>
+        </article>
+        <article class="step">
+          <h3>初选与确认</h3>
+          <p>48 小时内提供初选片单，家庭可标注偏好的表情与互动瞬间，再进入正式调色。</p>
+        </article>
+        <article class="step">
+          <h3>成片交付</h3>
+          <p>7 日内交付高清成片与微剪辑，附带拍摄花絮和一张用于留念的家庭合影冲印建议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">JOURNAL</span>
+        <h2>木子姥姥和溜溜照片 · 影像资讯与观察</h2>
+        <p>关于家庭生活记录的方法、季节拍摄建议与老照片保护的实用内容，持续更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <figure><img src="https://images.unsplash.com/photo-1495084902607-bbabd5864fae?auto=format&fit=crop&w=600&q=70" alt="木子姥姥和溜溜照片之冬日下午室内生活记录准备" loading="lazy" width="600" height="375"></figure>
+          <div>
+            <span class="news-date">2026 年 11 月 26 日</span>
+            <h3>冬日家庭记录，为什么更适合在下午两点开始</h3>
+            <p>冬季太阳高度角低、光线偏暖，下午两点到四点之间，室内的窗光最柔和。木子姥姥和溜溜照片建议把半日跟拍的核心时段放在这一窗口，避开早上背光的厨房和中午刺眼的阳台。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <figure><img src="https://images.unsplash.com/photo-1506863530036-1efeddceb993?auto=format&fit=crop&w=600&q=70" alt="木子姥姥和溜溜照片之家庭老照片整理与数字化建议" loading="lazy" width="600" height="375"></figure>
+          <div>
+            <span class="news-date">2026 年 10 月 18 日</span>
+            <h3>老照片修复前，先别急着做“上色”</h3>
+            <p>很多家庭拿到修复后的照片，总觉得"不像本人"。木子姥姥和溜溜照片的经验是：先做无损扫描和结构修补，再评估是否上色，保留原始颗粒与纸张纹理，通常比全彩还原更耐看。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <figure><img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=70" alt="木子姥姥和溜溜照片之祖孙互动拍摄中的沟通方法" loading="lazy" width="600" height="375"></figure>
+          <div>
+            <span class="news-date">2026 年 9 月 9 日</span>
+            <h3>让长辈放松的三种沟通方式</h3>
+            <p>面对镜头不自在，是家庭记录里最常见的难题。木子姥姥和溜溜照片的做法是不谈"拍照"，而是先聊菜价、聊孙辈的作业，等对话自然展开再举起相机，抓到的表情往往更真实。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2>关于木子姥姥和溜溜照片的常见问题</h2>
+        <p>点击问题展开答案，如需进一步了解可移步页面底部的预约咨询。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>需要提前布置家里吗？</span><span class="icon">+</span></button>
+          <div class="faq-a"><p>不需要。木子姥姥和溜溜照片强调的是生活原有状态，日常的衣物、玩具、餐具都是画面的一部分。只需在拍摄前简单整理出可转身的通道，避免杂物遮挡即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>孩子不配合怎么办？</span><span class="icon">+</span></button>
+          <div class="faq-a"><p>我们会先陪孩子玩十到十五分钟，等他熟悉环境再开始拍摄。木子姥姥和溜溜照片的拍摄全程不喊口令、不做强制引导，孩子想跑就跑，镜头会跟上去。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>老照片修复会丢失原本的颜色吗？</span><span class="icon">+</span></button>
+          <div class="faq-a"><p>不会。修复前会先做无损扫描并保留原始文件，所有修补操作在副本上进行。交付时同时提供原扫描件与修复件，方便家庭自行比对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>可以只预约单张合影吗？</span><span class="icon">+</span></button>
+          <div class="faq-a"><p>可以。木子姥姥和溜溜照片设有轻量合影档位，约 60 分钟，适合节日团聚或长辈生日当天临时预约，具体档期以咨询确认为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>成片版权与使用范围如何约定？</span><span class="icon">+</span></button>
+          <div class="faq-a"><p>成片版权归家庭所有，可用于个人留念与家庭分享。木子姥姥和溜溜照片仅在获得书面授权后，才会将作品用于作品集展示，并会隐去可识别的门牌与学校信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">CONTACT</span>
+        <h2>预约木子姥姥和溜溜照片的拍摄档期</h2>
+        <p>填写下方信息或电话咨询，我们会在两个工作日内回复可预约时段与报价明细。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>联系信息</h3>
+          <ul class="contact-list">
+            <li><strong>预约电话：</strong>400-820-1887（周一至周六 9:30–19:00）</li>
+            <li><strong>邮件地址：</strong>hello@muzilaolao.example</li>
+            <li><strong>服务范围：</strong>市区上门拍摄，周边城市按里程计费</li>
+            <li><strong>档期说明：</strong>周末与节假日前两周通常满档，建议尽早沟通</li>
+            <li><strong>地址：</strong>木子姥姥和溜溜照片影像工作室 · 河畔里 12 号 3 层</li>
+          </ul>
+          <div class="modal-actions" style="justify-content:flex-start">
+            <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+            <button class="btn btn-accent" id="shareBtn">分享给家人</button>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>快速预约</h3>
+          <form id="bookForm" novalidate>
+            <label class="field">姓名 / 称呼
+              <input type="text" name="name" placeholder="例如：王女士" required>
+            </label>
+            <label class="field">感兴趣的服务
+              <select name="service">
+                <option>半日生活跟拍</option>
+                <option>祖孙家庭合影</option>
+                <option>老照片修复与数字化</option>
+                <option>年度成长档案</option>
+              </select>
+            </label>
+            <label class="field">联系方式
+              <input type="tel" name="phone" placeholder="手机号或微信" required>
+            </label>
+            <label class="field">补充说明
+              <textarea name="note" rows="3" placeholder="希望记录的时段、家庭成员人数等"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">提交预约意向</button>
+            <p class="form-note">提交后仅用于档期沟通，不会用于其他用途。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <h3>木子姥姥和溜溜照片</h3>
+      <p>专注祖孙日常与家庭生活记录，用自然光与真实节奏，保存那些容易消失的平凡瞬间。</p>
+      <p>© 2026 木子姥姥和溜溜照片 影像工作室</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#gallery">影像作品</a></li>
+        <li><a href="#services">服务项目</a></li>
+        <li><a href="#flow">服务流程</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容专栏</h3>
+      <ul>
+        <li><a href="#news">影像资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#gallery">标签筛选</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与合规</h3>
+      <ul>
+        <li><a href="#contact">400-820-1887</a></li>
+        <li><a href="#contact">hello@muzilaolao.example</a></li>
+        <li><a href="#faq">版权与隐私说明</a></li>
+        <li><a href="#contact">上门服务范围</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>木子姥姥和溜溜照片 · 家庭生活影像内容平台</span>
+    <span>页面更新时间：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav-links a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip[data-filter]'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var grid = document.getElementById('cardGrid');
+  var currentFilter = '全部';
+  var emptyEl = null;
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okFilter = (currentFilter === '全部') || tags.indexOf(currentFilter.toLowerCase()) > -1;
+      var okQuery = !q || tags.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var visible = okFilter && okQuery;
+      card.style.display = visible ? '' : 'none';
+      if(visible) count++;
+    });
+    if(count === 0){
+      if(!emptyEl){
+        emptyEl = document.createElement('p');
+        emptyEl.className = 'empty';
+        grid.appendChild(emptyEl);
+      }
+      emptyEl.textContent = '没有找到匹配“' + (searchInput.value || currentFilter) + '”的作品，试试“居家”“户外”或“成长”。';
+      emptyEl.style.display = '';
+    } else if(emptyEl){
+      emptyEl.style.display = 'none';
+    }
+    filterHint.textContent = '当前展示 ' + count + ' 组作品，筛选条件：' + currentFilter + (q ? ' / 关键词“' + searchInput.value + '”' : '') + '。';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === '1';
+      var num = parseInt(btn.getAttribute('data-likes'), 10);
+      if(liked){
+        num -= 1;
+        btn.setAttribute('data-liked','0');
+        btn.textContent = '♡ ' + num;
+        btn.classList.remove('active');
+      }else{
+        num += 1;
+        btn.setAttribute('data-liked','1');
+        btn.textContent = '♥ ' + num;
+        btn.classList.add('active');
+      }
+      btn.setAttribute('data-likes', num);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('active');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在下次预约时提及这组风格' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        openModal('复制链接','请手动复制当前浏览器地址栏链接。');
+      });
+    }else{
+      openModal('复制链接','您的浏览器不支持自动复制，请手动复制地址栏链接。');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '木子姥姥和溜溜照片', text: '把木子姥姥和溜溜照片里那些平凡的日常，留在最耐看的一格里。', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      openModal('分享给家人','可复制本页链接分享，或告知家人直接搜索“木子姥姥和溜溜照片”。');
+    }
+  });
+
+  /* 预约表单 */
+  document.getElementById('bookForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var form = e.target;
+    if(!form.name.value.trim() || !form.phone.value.trim()){
+      openModal('信息未填写完整','请至少填写称呼与联系方式，方便我们回复可用档期。');
+      return;
+    }
+    openModal('预约意向已提交','感谢您的咨询，我们会在两个工作日内联系您确认时段与报价。');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = ['story','gallery','services','flow','news','faq','contact'];
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          document.querySelectorAll('.nav-links a').forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
